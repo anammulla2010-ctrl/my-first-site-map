@@ -1,0 +1,17 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "The Colosseum",
+        "era": "Roman Empire",
+        "type": "Amphitheatre"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [12.4922, 41.8902]
+      }
+    }
+  ]
+}
