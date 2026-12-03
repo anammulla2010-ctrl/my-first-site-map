@@ -12,6 +12,18 @@
         "type": "Point",
         "coordinates": [12.4922, 41.8902]
       }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Shaniwar Wada",
+        "era": "Maratha Empire (1732)",
+        "type": "Historic Fortification"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [73.8553, 18.5195]
+      }
     }
   ]
 }
